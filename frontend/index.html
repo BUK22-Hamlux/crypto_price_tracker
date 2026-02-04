@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoTracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="overlay" class="overlay"></div>
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+    <div class="container">
+        <header>
+            <h1>Crypto<span>Tracker</span></h1>
+            <div class="status">
+                <span class="pulse"></span> Live Market
+            </div>
+            <div class="controls">
+                <select id="currencySelect">
+                    <option value="usd">USD ($)</option>
+                    <option value="eur">EUR (€)</option>
+                    <option value="ngn">NGN (₦)</option>
+                </select>
+            </div>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="coinSearch" placeholder="Search for a coin (e.g. btc)...">
+        </div>
+
+        <div class="coin-grid" id="coinGrid">
+            <div class="loading">Loading market data...</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
